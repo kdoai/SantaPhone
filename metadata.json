@@ -1,0 +1,7 @@
+{
+  "name": "Santa Hotline Live",
+  "description": "A magical real-time voice call experience with Santa Claus using Gemini Live API. Call the North Pole, hear the ringtones, and talk directly to Santa about your Christmas wishes!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
